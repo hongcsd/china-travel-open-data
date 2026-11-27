@@ -38,3 +38,7 @@ Structured, UTF-8 CSV reference tables for China inbound entry policies and urba
 > PandaWander Editorial Team (2026). *China Entry Exemption, 240-Hour Transit Ports & City Metro Payments (Official-Source CSV Datasets)*. PandaWander. https://pandawander.com/data/
 
 Questions or corrections: `hello@pandawander.com` (include the dataset URL and official source notice).
+
+## Archival DOI (Zenodo)
+
+- Archival snapshot & citation: [10.5281/zenodo.24612164](https://doi.org/10.5281/zenodo.24612164) ([Zenodo record](https://zenodo.org/records/24612164))
