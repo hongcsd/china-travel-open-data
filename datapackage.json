@@ -1,0 +1,55 @@
+{
+  "name": "china-travel-open-data",
+  "title": "China Entry Exemption, 240-Hour Transit Ports & City Metro Payments (Official-Source CSV Datasets)",
+  "description": "Structured UTF-8 CSV tables compiled from dated Chinese Ministry of Foreign Affairs (MFA), National Immigration Administration (NIA), and municipal metro notices.",
+  "homepage": "https://pandawander.com/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "PandaWander Editorial Team",
+      "path": "https://pandawander.com/",
+      "email": "hello@pandawander.com",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "china-30-day-entry-exemption",
+      "path": "data/china-30-day-entry-exemption.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "homepage": "https://pandawander.com/data/china-30-day-entry-exemption/",
+      "description": "50 countries eligible for China's 30-day unilateral entry exemption, including December 31, 2026 expiry status and MFA notice URLs (checked 2026-11-14 / 2026-11-25)."
+    },
+    {
+      "name": "china-240-hour-transit-countries",
+      "path": "data/china-240-hour-transit-countries.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "homepage": "https://pandawander.com/data/china-240-hour-transit-ports/",
+      "description": "57 eligible nationalities under China's 240-hour visa-free transit policy following NIA grouping (checked 2026-10-31)."
+    },
+    {
+      "name": "china-240-hour-transit-ports",
+      "path": "data/china-240-hour-transit-ports.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "homepage": "https://pandawander.com/data/china-240-hour-transit-ports/",
+      "description": "All 65 designated entry ports across 24 provincial-level regions with permitted stay areas under China's 240-hour transit rule (checked 2026-10-31)."
+    },
+    {
+      "name": "china-metro-payments",
+      "path": "data/china-metro-payments.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "homepage": "https://pandawander.com/data/china-metro-payment-by-city/",
+      "description": "City-by-city metro payment options across 8 major Chinese cities separating contactless bank-card gate entry, QR codes, and ticket machines (checked 2026-10-31)."
+    }
+  ]
+}

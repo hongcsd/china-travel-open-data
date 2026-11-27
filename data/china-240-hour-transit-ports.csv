@@ -1,0 +1,66 @@
+sn,province,port,port_type,permitted_stay_area
+1,Beijing,Beijing Capital International Airport,airport,Beijing Municipality
+2,Beijing,Beijing Daxing International Airport,airport,Beijing Municipality
+3,Tianjin,Tianjin Binhai International Airport,airport,Tianjin Municipality
+4,Tianjin,Tianjin Port(Passenger),seaport,Tianjin Municipality
+5,Hebei,Shijiazhuang Zhengding International Airport,airport,Hebei Province
+6,Hebei,Qinhuangdao Port(Passenger),seaport,Hebei Province
+7,Liaoning,Shenyang Taoxian International Airport,airport,Liaoning Province
+8,Liaoning,Dalian Zhoushuizi International Airport,airport,Liaoning Province
+9,Liaoning,Dalian Port(Passenger),seaport,Liaoning Province
+10,Shanghai,Shanghai Hongqiao International Airport,airport,Shanghai Municipality
+11,Shanghai,Shanghai Pudong International Airport,airport,Shanghai Municipality
+12,Shanghai,Shanghai Port (Passenger),seaport,Shanghai Municipality
+13,Jiangsu,Nanjing Lukou International Airport,airport,Jiangsu Province
+14,Jiangsu,Sunan Shuofang International Airport,airport,Jiangsu Province
+15,Jiangsu,Yangzhou Taizhou International Airport,airport,Jiangsu Province
+16,Jiangsu,Lianyungang Port (Passenger),seaport,Jiangsu Province
+17,Zhejiang,Hangzhou Xiaoshan International Airport,airport,Zhejiang Province
+18,Zhejiang,Ningbo Lishe International Airport,airport,Zhejiang Province
+19,Zhejiang,Wenzhou Longwan International Airport,airport,Zhejiang Province
+20,Zhejiang,Yiwu Airport,airport,Zhejiang Province
+21,Zhejiang,Wenzhou Port(Passenger),seaport,Zhejiang Province
+22,Zhejiang,Zhoushan Port(Passenger),seaport,Zhejiang Province
+23,Anhui,Hefei Xinqiao International Airport,airport,Anhui Province
+24,Anhui,Huangshan Tunxi International Airport,airport,Anhui Province
+25,Fujian,Fuzhou Changle International Airport,airport,Fujian Province
+26,Fujian,Xiamen Gaoqi International Airport,airport,Fujian Province
+27,Fujian,Quanzhou Jinjiang International Airport,airport,Fujian Province
+28,Fujian,Wuyishan Airport,airport,Fujian Province
+29,Fujian,Xiamen Port(Passenger),seaport,Fujian Province
+30,Shandong,Jinan Yaoqiang International Airport,airport,Shandong Province
+31,Shandong,Qingdao Jiaodong International Airport,airport,Shandong Province
+32,Shandong,Yantai Penglai International Airport,airport,Shandong Province
+33,Shandong,Weihai Dashuipo International Airport,airport,Shandong Province
+34,Shandong,Qingdao Port(Passenger),seaport,Shandong Province
+35,Henan,Zhengzhou Xinzheng International Airport,airport,Henan Province
+36,Hubei,Wuhan Tianhe International Airport,airport,Hubei Province
+37,Hunan,Changsha Huanghua International Airport,airport,Hunan Province
+38,Hunan,Zhangjiajie Hehua International Airport,airport,Hunan Province
+39,Guangdong,Guangzhou Baiyun International Airport,airport,Guangdong Province(Exits available at all open ports across the province)
+40,Guangdong,Shenzhen Bao'an International Airport,airport,Guangdong Province(Exits available at all open ports across the province)
+41,Guangdong,Jieyang Chaoshan International Airport,airport,Guangdong Province(Exits available at all open ports across the province)
+42,Guangdong,Nansha Port(Passenger),seaport,Guangdong Province(Exits available at all open ports across the province)
+43,Guangdong,Shekou Port(Passenger),seaport,Guangdong Province(Exits available at all open ports across the province)
+44,Guangdong,Guangzhou Pazhou Ferry Terminal,seaport,Guangdong Province(Exits available at all open ports across the province)
+45,Guangdong,Zhongshan Port (Passenger),seaport,Guangdong Province(Exits available at all open ports across the province)
+46,Guangdong,Hengqin Port,as listed,Guangdong Province(Exits available at all open ports across the province)
+47,Guangdong,Hong Kong-Zhuhai-Macao Bridge Port,land or rail,Guangdong Province(Exits available at all open ports across the province)
+48,Guangdong,West Kowloon Station Port of Guangzhou-Shenzhen-Hong Kong Express Rail Link,land or rail,Guangdong Province(Exits available at all open ports across the province)
+49,Hainan,Haikou Meilan International Airport,airport,Hainan Province
+50,Hainan,Sanya Phoenix International Airport,airport,Hainan Province
+51,Chongqing,Chongqing Jiangbei International Airport,airport,Chongqing Municipality
+52,Guizhou,Guiyang Longdongbao International Airport,airport,Guizhou Province
+53,Shaanxi,Xi'an Xianyang International Airport,airport,Shaanxi Province
+54,Shanxi,Taiyuan Wusu International Airport,airport,Taiyuan City and Datong City
+55,Heilongjiang,Harbin Taiping International Airport,airport,Harbin City
+56,Jiangxi,Nanchang Changbei International Airport,airport,Nanchang City and Jingdezhen City
+57,Guangxi,Nanning Wuxu International Airport,airport,"A total of 12 cities:Nanning, Liuzhou,Guilin, Wuzhou,Beihai, Fangchenggang, Qinzhou, Guigang,Yulin, Hezhou,Hechi,and Laibin"
+58,Guangxi,Guilin Liangjiang International Airport,airport,"A total of 12 cities:Nanning, Liuzhou,Guilin, Wuzhou,Beihai, Fangchenggang, Qinzhou, Guigang,Yulin, Hezhou,Hechi,and Laibin"
+59,Guangxi,Beihai Fucheng Airport,airport,"A total of 12 cities:Nanning, Liuzhou,Guilin, Wuzhou,Beihai, Fangchenggang, Qinzhou, Guigang,Yulin, Hezhou,Hechi,and Laibin"
+60,Guangxi,Beihai Port(Passenger),seaport,"A total of 12 cities:Nanning, Liuzhou,Guilin, Wuzhou,Beihai, Fangchenggang, Qinzhou, Guigang,Yulin, Hezhou,Hechi,and Laibin"
+61,Sichuan,Chengdu Shuangliu International Airport,airport,"A total of 11 cities:Chengdu, Zigong,Luzhou, Deyang,Suining, Neijiang,Leshan, Yibin,Ya'an, Meishan,and Ziyang"
+62,Sichuan,Chengdu Tianfu International Airport,airport,"A total of 11 cities:Chengdu, Zigong,Luzhou, Deyang,Suining, Neijiang,Leshan, Yibin,Ya'an, Meishan,and Ziyang"
+63,Yunnan,Kunming Changshui International Airport,airport,"A total of 9 cities and autonomous prefectures: Kunming,Yuxi Chuxiong,Honghe, Wenshan,Pu'er, Xishuangbanna, Dali,and Lijiang"
+64,Yunnan,Lijiang Sanyi International Airport,airport,"A total of 9 cities and autonomous prefectures: Kunming,Yuxi Chuxiong,Honghe, Wenshan,Pu'er, Xishuangbanna, Dali,and Lijiang"
+65,Yunnan,Mohan Railway Port,land or rail,"A total of 9 cities and autonomous prefectures: Kunming,Yuxi Chuxiong,Honghe, Wenshan,Pu'er, Xishuangbanna, Dali,and Lijiang"
