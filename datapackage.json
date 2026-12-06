@@ -25,7 +25,7 @@
       "format": "csv",
       "encoding": "utf-8",
       "homepage": "https://pandawander.com/data/china-30-day-entry-exemption/",
-      "description": "50 countries eligible for China's 30-day unilateral entry exemption, including December 31, 2026 expiry status and MFA notice URLs (checked 2026-11-14 / 2026-11-25)."
+      "description": "50 countries eligible for China's 30-day unilateral entry exemption: 49 countries extended through December 31, 2028 (24:00 Beijing time) per MFA's 1 December 2026 notice, with Brunei listed separately (no end date set); checked 2026-12-03."
     },
     {
       "name": "china-240-hour-transit-countries",
