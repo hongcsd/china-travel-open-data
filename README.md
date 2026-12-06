@@ -41,4 +41,5 @@ Questions or corrections: `hello@pandawander.com` (include the dataset URL and o
 
 ## Archival DOI (Zenodo)
 
-- Archival snapshot & citation: [10.5281/zenodo.24612164](https://doi.org/10.5281/zenodo.24612164) ([Zenodo record](https://zenodo.org/records/24612164))
+- Latest archival snapshot (v2026.12): [10.5281/zenodo.24895589](https://doi.org/10.5281/zenodo.24895589) ([Zenodo record](https://zenodo.org/records/24895589))
+- All-versions Concept DOI: [10.5281/zenodo.24612163](https://doi.org/10.5281/zenodo.24612163)
